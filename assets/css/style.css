@@ -1,0 +1,523 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background: #f4f0fa;
+}
+
+/* ÜST BAŞLIK KUTUSU */
+.ust-kutu {
+    display: flex;
+    width: 100%;
+    height: 150px;
+    background: #cce1f3;
+    border: 3px solid #e8dcf7;
+    border-radius: 0;
+    align-items: center;
+    padding: 30px 60px;
+    margin-bottom: 0;
+    box-shadow: 0 4px 15px rgba(86,61,124,0.08);
+}
+
+/* ÇANTA SİMGESİ */
+.canta {
+    font-size: 90px;
+    padding-right: 40px;
+    border-right: 3px solid #74549b;
+}
+
+/* BAŞLIK YAZISI */
+.baslik {
+    padding-left: 50px;
+}
+
+.baslik h1 {
+    font-size: 60px;
+    color: #563d7c;
+    margin: 0;
+    font-weight: bold;
+}
+
+.baslik p {
+    font-size: 22px;
+    color: #563d7c;
+    margin: 10px 0 0;
+}
+
+/* SAYFA DÜZENİ */
+.sayfa {
+    display: flex;
+    gap: 0;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+/* SOL MENÜ */
+.menu {
+    width: 230px;
+    min-height: 800px;
+    background: #cce1f3;
+    border-radius: 0 0 20px 20px;
+    padding: 35px 18px;
+    flex-shrink: 0;
+    text-align: left;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 20px 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.menu a:hover {
+    background: #9bbbd6;
+    transform: translateX(5px);
+}
+
+.menu-ekle {
+    background: #cce1f3;
+    height: 30px;
+    border-radius: 0 !important;
+}
+
+/* ORTA İÇERİK */
+.icerik {
+    flex: 1;
+    background: white;
+    border: 2px solid #e8dcf7;
+    border-radius: 20px;
+    padding: 55px;
+    min-height: 680px;
+    box-shadow: 0 5px 20px rgba(86,61,124,0.08);
+}
+
+.icerik h1 {
+    color: #29134d;
+    font-size: 42px;
+}
+
+.icerik p {
+    color: #49405c;
+    font-size: 22px;
+}
+
+.icerik hr {
+    border: 1px solid #e3cafa;
+    margin: 35px 0;
+}
+
+/* ŞİRKET ADI */
+input[name="sirket_adi"] {
+    width: 400px;
+    height: 45px;
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid #cbb8e8;
+    border-radius: 10px;
+}
+
+/* POZİSYON */
+input[name="pozisyon"] {
+    width: 400px;
+    height: 45px;
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid #cbb8e8;
+    border-radius: 10px;
+}
+
+/* BAŞVURU TARİHİ */
+input[name="basvuru_tarihi"] {
+    width: 400px;
+    height: 45px;
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid #cbb8e8;
+    border-radius: 10px;
+}
+
+/* AÇIKLAMA */
+textarea[name="aciklama"] {
+    width: 400px;
+    height: 120px;
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid #cbb8e8;
+    border-radius: 10px;
+    resize: vertical;
+}
+
+.icerik h2 {
+    color: #29134d;
+    font-size: 30px;
+}
+
+/* BAŞVURULARIM TABLOSU */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 25px;
+    background: white;
+    font-size: 16px;
+    border: 1px solid #e8dcf7;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #cce1f3;
+    color: #563d7c;
+    padding: 18px 12px;
+    text-align: center;
+    border: 1px solid #e8dcf7;
+}
+
+table td {
+    padding: 15px 12px;
+    text-align: center;
+    border: 1px solid #e8dcf7;
+}
+
+table tr:hover {
+    background: #f4f0fa;
+}
+
+/* TABLO İŞLEM BUTONLARI */
+table td a {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 4px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* DURUMU GÜNCELLE */
+table td a[href*="basvuru_guncelle"] {
+    background: #cce1f3;
+    color: #294b70;
+}
+
+table td a[href*="basvuru_guncelle"]:hover {
+    background: #9bbbd6;
+}
+
+/* BAŞVURUYU SİL BUTONU */
+table td a.sil-butonu {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 4px;
+    border-radius: 12px;
+    background: #f8dddd;
+    color: #a83232;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+table td a.sil-butonu:hover {
+    background: #efbcbc;
+    color: #8b2020;
+    transform: translateY(-2px);
+}
+
+/* KÜÇÜK EKRANLAR */
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .canta {
+        font-size: 55px;
+        padding-right: 20px;
+    }
+
+    .baslik {
+        padding-left: 20px;
+        background: #9bbbd6;
+    }
+
+    .baslik h1 {
+        font-size: 32px;
+        color: #294b70 !important;
+    }
+
+    .baslik p {
+        font-size: 14px;
+    }
+
+    .sayfa {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .icerik {
+        padding: 35px 55px 55px;
+        margin-top: 0;
+    }
+
+    .icerik h1 {
+        margin-top: -20px;
+        transform: translateY(-15px);
+        padding: 35px 35px 55px;
+    }
+
+    .ust-kutu {
+        height: 150px !important;
+        min-height: 0 !important;
+        margin-top: 0;
+        background: #b7d2e9;
+        margin-bottom: 0;
+    }
+}
+
+/* KUTULARIN KÖŞE AYARI */
+.ust-kutu {
+    margin-bottom: 0 !important;
+    border-radius: 0;
+}
+
+.sayfa {
+    margin-top: 0 !important;
+    gap: 0 !important;
+    margin-top: -3px !important;
+}
+
+.menu {
+    margin-top: 0 !important;
+    border-radius: 0 0 20px 20px !important;
+    border-top: none !important;
+}
+
+.icerik {
+    border-radius: 0;
+}
+
+/* ÇIKIŞ YAP TASARIMI */
+.menu a:last-child:hover {
+    color: black;
+    transform: translateX(5px);
+}
+
+/* ÇIKIŞ SAYFASI */
+.cikis-icerik {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 680px;
+}
+
+.cikis-simge {
+    width: 150px;
+    height: 150px;
+    background: #eee4fa;
+    color: #563d7c;
+    border-radius: 50%;
+    font-size: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cikis-icerik h1 {
+    color: #563d7c;
+    font-size: 42px;
+}
+
+.cikis-icerik p {
+    font-size: 23px;
+    line-height: 1.7;
+}
+
+.giris-butonu {
+    background: #563d7c;
+    color: white;
+    text-decoration: none;
+    padding: 18px 30px;
+    border-radius: 15px;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.giris-butonu:hover {
+    background: #74549b;
+}
+
+/* BAŞVURU BAŞARI MESAJI */
+.basari-mesaji {
+    background: #e5f5f2;
+    color: #265b6b;
+    border: 1px solid #577980;
+    border-radius: 12px;
+    padding: 18px;
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* GÜNCELLEME MESAJI */
+.guncelle-mesaji {
+    margin-top: 35px;
+    padding: 20px;
+    background: #e5f5e9;
+    color: #267342;
+    border: 2px solid #a8d9b5;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.guncelle-mesaji + .giris-butonu {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* SİLME ONAY PENCERESİ */
+.sil-pencere {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(35, 25, 50, 0.45);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.sil-kutu {
+    width: 420px;
+    max-width: 90%;
+    background: white;
+    border: 2px solid #e8dcf7;
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.sil-simge {
+    width: 65px;
+    height: 65px;
+    background: #f8dddd;
+    color: #a83232;
+    border-radius: 50%;
+    font-size: 40px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sil-kutu h2 {
+    color: #563d7c;
+    font-size: 26px;
+}
+
+.sil-kutu p {
+    font-size: 18px;
+    color: #49405c;
+}
+
+.sil-islemler {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.sil-islemler button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#evetSil {
+    background: #f8dddd;
+    color: #a83232;
+}
+
+#vazgec {
+    background: #cce1f3;
+    color: #294b70;
+}
+/* Yeni Durum yazısı */
+label {
+    color: #563d7c;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Durum seçme kutusu */
+select[name="durum"] {
+    width: 400px;
+    height: 45px;
+    padding: 10px;
+    font-size: 16px;
+    color: #563d7c;
+    background: white;
+    border: 2px solid #cbb8e8;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Güncelle butonu */
+button[name="guncelle"] {
+    padding: 12px 25px;
+    background: #b0f1e6;
+    color: #78dfcd;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[name="guncelle"]:hover {
+    background: #7ad3c7;
+}
+.kaydet-butonu {
+    padding: 14px 28px;
+    background: #4eccdd;
+    color: #294b70;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.kaydet-butonu:hover {
+    background: #b0f1e6;
+    transform: translateY(-2px);
+}
